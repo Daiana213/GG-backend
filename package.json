@@ -1,0 +1,21 @@
+{
+  "name": "gestor-gastos-backend",
+  "version": "1.0.0",
+  "description": "Backend mínimo para desarrollo",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon src/app.js",
+    "start": "node src/app.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^4.22.1",
+    "pg": "^8.20.0",
+    "yahoo-finance2": "^3.13.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
